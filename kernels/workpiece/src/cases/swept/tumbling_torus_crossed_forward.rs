@@ -1,6 +1,8 @@
 //! The initial torus is centered at (3, 0, 2), with axis parallel to z, major radius 1 and tube
 //! radius 0.22. The major radius is the radius of the circle through the tube's centers. It is a
 //! ring torus, including its interior.
+// The case gives 0.7071 as a number of its own, not as √½.
+#![allow(clippy::approx_constant)]
 use crate::prelude::*;
 use crate::sweeps::*;
 

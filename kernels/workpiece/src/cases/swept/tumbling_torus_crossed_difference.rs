@@ -1,5 +1,7 @@
 //! Make two swept solids A and B from the same torus: center (3, 0, 2), axis parallel to z, major
 //! radius 1, tube radius 0.22, including its interior.
+// The case gives 0.7071 as a number of its own, not as √½.
+#![allow(clippy::approx_constant)]
 use crate::prelude::*;
 use crate::sweeps::*;
 
